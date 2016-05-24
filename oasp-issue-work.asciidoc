@@ -4,7 +4,7 @@ toc::[]
 = Issue creation and resolution
 
 == Issue creation
-You can create an issue [here](https://github.com/oasp-forge/oasp4js-rev/issues/new). Please put a label on the issue to mark whether you suggest an enhancement, report an error or something else.
+You can create an issue link:https://github.com/oasp-forge/oasp4js-rev/issues/new[here]. Please put a label on the issue to mark whether you suggest an enhancement, report an error or something else.
 
 When reporting errors: 
 
