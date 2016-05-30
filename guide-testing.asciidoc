@@ -1,0 +1,51 @@
+#Testing Guide
+
+== Test-Driven Development
+
+Test-driven development (TDD) is a software development process that relies on another two practices: Test Fist Develop and Refactoring. 
+
+When we work with this methodology we base on the repetition of a very short development cycle. The requirements are turned into very specific test cases, then the software is improved to pass the new tests, only. This is opposed to software development that allows software to be added that isn't proven to meet requirements. The next step is refactoring the code.
+
+The goal is get a clean code that works. The idea is translate the tests, with this, when the test are passed we have a software that satisfy the requirements. 
+
+=== Benefits
+
+TODO
+
+=== Limitations
+
+The Test-driven development require that the test can be automatized. This is complex in the next fields
+
+1 - Graphic User Interfaces (GUIs), although there are some partial solution
+2 - Distributed object, although the simulated objects (MockObjects) can help us 
+3 - Database (DB). Do test of code that works with a DB is complex because require add some data in the DB and be sure that this data are in the DB in the moment we are testing. Also we need to have a DB that we can modify it freely
+
+== TDD in AngularJS2
+
+To test our AngularJS2 applications we are going to use Jasmine and Karma tools
+
+=== Testing AngularJS2 Components
+
+[source,java]
+----
+import {it, describe, expect, beforeEach, inject} from 'angular2/testing';
+import {MyList} from "./my-list";
+import {MyService} from "../services/my-service";
+ 
+describe('MyList Tests', () => {
+    let list:MyList;
+    let service:MyService = new MyService();
+ 
+    beforeEach(() => {
+        list = new MyList(service);
+    });
+ 
+    it('Should get 5 dogs', () => {
+        list.ngOnInit();
+ 
+        expect(list.items.length).toBe(5);
+        expect(list.items).toEqual(['golden retriever', 'french bulldog', 'german shepherd', 'alaskan husky', 'jack russel terrier']);
+    });
+});
+----
+
