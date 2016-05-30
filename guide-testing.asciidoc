@@ -1,6 +1,5 @@
-#Testing Guide
 
-== Test-Driven Development
+= Test-Driven Development
 
 Test-driven development (TDD) is a software development process that relies on another two practices: Test Fist Develop and Refactoring. 
 
