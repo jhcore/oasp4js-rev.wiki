@@ -19,9 +19,9 @@ TODO
 
 The Test-driven development require that the test can be automatized. This is complex in the next fields
 
-1 - Graphic User Interfaces (GUIs), although there are some partial solution
-2 - Distributed object, although the simulated objects (MockObjects) can help us 
-3 - Database (DB). Do test of code that works with a DB is complex because require add some data in the DB and be sure that this data are in the DB in the moment we are testing. Also we need to have a DB that we can modify it freely
+* Graphic User Interfaces (GUIs), although there are some partial solution
+* Distributed object, although the simulated objects (MockObjects) can help us 
+* Database (DB). Do test of code that works with a DB is complex because require add some data in the DB and be sure that this data are in the DB in the moment we are testing. Also we need to have a DB that we can modify it freely
 
 = TDD in AngularJS2
 
