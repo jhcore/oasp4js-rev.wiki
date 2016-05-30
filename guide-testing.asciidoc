@@ -3,6 +3,8 @@ toc::[]
 
 = Test-Driven Development
 
+=== Introduction 
+
 Test-driven development (TDD) is a software development process that relies on another two practices: Test Fist Develop and Refactoring. 
 
 When we work with this methodology we base on the repetition of a very short development cycle. The requirements are turned into very specific test cases, then the software is improved to pass the new tests, only. This is opposed to software development that allows software to be added that isn't proven to meet requirements. The next step is refactoring the code.
@@ -21,7 +23,7 @@ The Test-driven development require that the test can be automatized. This is co
 2 - Distributed object, although the simulated objects (MockObjects) can help us 
 3 - Database (DB). Do test of code that works with a DB is complex because require add some data in the DB and be sure that this data are in the DB in the moment we are testing. Also we need to have a DB that we can modify it freely
 
-== TDD in AngularJS2
+= TDD in AngularJS2
 
 To test our AngularJS2 applications we are going to use Jasmine and Karma tools
 
