@@ -3,7 +3,7 @@ toc::[]
 
 == CRUD Tutorial
 
-This tutorial describe the simple structure that OASP4JS advise to create a CRUD functionality.
+This tutorial describe the simple structure that OASP4JS advice to create a CRUD functionality.
 
 == Structure 
 
