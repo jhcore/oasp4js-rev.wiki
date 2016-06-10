@@ -46,6 +46,10 @@ buttonDefs:Object = [
 (...)
 ----
 
+=== Step 2: Include the buttons in the template
+
+Now, we need to add the tag in the template
+
 sample.component.html
 [source,html]
 ----
