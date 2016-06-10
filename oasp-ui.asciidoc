@@ -11,7 +11,13 @@ TODO
 
 The button bar component helps you to create a group of buttons and define the actions you wants they have. 
 
-Example:
+If you want to include this component on your application you need to do the next:
+
+=== Step 1: Create a button array
+
+We need to create a variable in the component controller and define all the buttons we want to include in the view. The buttons have the next attributes: 
+
+TODO -> Put a table with attributes (we have label, onClick and isActive for now)
 
 sample.component.ts
 [source,javascript]
